@@ -44,37 +44,59 @@ header>div.container-flex {
 
 
 }   
-
+/* 
 .container-flex {
     width: 85%;
     max-width: 1440px;
     margin: 0 auto;
-}
+} */
 
 #logo {
     width: 270px;
+    margin-left: 300px;
     /* padding: 30px; */
 }
 
-.links {
-
+/* .links {
     display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    gap: 80px;
+    justify-content: space-between;
+     gap: 80px;
     font-family: britannic;
-    flex-direction: column;
-    height: 100%;
+    margin-top: 30px;
+    margin-right: 70px;
+    
+
 }
 
 .links a {
     font-size: 30px;
     color: var(--preto);
-    /* text-decoration: ; */
+   
 }
 
 .links a:hover {
     color: var(--azul-escuro);
+} */
+
+/* * LINKS */ 
+.links {
+    display: flex;
+    align-items: center;
+    gap: 130px;
+    margin-right: 470px;
+    margin-top: 60px;
+}
+
+.links a {
+    font-size: 48px;
+    color: var(--preto);
+    text-decoration: underline;
+}
+
+.links a:hover {
+    color: var(--azul-escuro);
+   
+    border-bottom: 1px solid var();
 }
 
 .btn-entrar:hover {
@@ -136,14 +158,16 @@ header>div.container-flex {
     transform: translateY(-8px);
 }
 
-.barra-de-pesquisa {
+/* .barra-de-pesquisa {
    display: flex;
    border: 2px solid var(--brancoperola);
-   border-radius: 2px;
+   border-radius: 20px;
    overflow: hidden;
    height: 40px;
+text-align: center; */
+  
    
-}
+/* } */
 
 #parallax {
     height: 250px;
