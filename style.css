@@ -1,0 +1,418 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+@font-face {
+    font-family: "britannic";
+    src: url(./fonts/britannic-regular.otf);
+}
+
+@font-face {
+    font-family: "Recursive";
+    src: url(./fonts/Recursive/);
+}
+
+:root {
+    --branco: #f6f1ee;
+    --azul-claro: #acc9e1;
+    --fundo-site: #8FB3C9;
+    --bege-claro: #e4dad3;
+    --azul-escuro: #5a88b9;
+    --preto: #000000;
+}
+
+body {
+    background-color: var(--fundo-site);
+}
+
+/* HEADER */
+
+header{
+    background-image: url(./img/Prancheta\ 10\ 1.jpg);
+    height: 1100px;
+    background-size: cover;
+}
+
+header>div.container-flex {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    height: 300px;
+
+
+}   
+
+.container-flex {
+    width: 85%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+#logo {
+    width: 270px;
+    /* padding: 30px; */
+}
+
+.links {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 80px;
+    font-family: britannic;
+    flex-direction: column;
+    height: 100%;
+}
+
+.links a {
+    font-size: 30px;
+    color: var(--preto);
+    /* text-decoration: ; */
+}
+
+.links a:hover {
+    color: var(--azul-escuro);
+}
+
+.btn-entrar:hover {
+    transform: scale(1.07);
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+}
+
+#icone-barras,
+#icone,
+#menu_botao {
+    display: none;
+}
+
+#SobreNos {
+    text-align: center;
+    font-size: 48px;
+    font-family: britannic;
+    color: #ffff;
+    text-decoration: underline;
+    margin-top: 55px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 0;
+
+}
+
+.card {
+    width: 400px;
+    background-color: var(--azul-escuro);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 40px;
+}
+
+
+.card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+
+.card p {
+    font-family: Recursive;
+    font-size: 30px;
+    color: var(--branco);
+    padding: 15px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.barra-de-pesquisa {
+   display: flex;
+   border: 2px solid var(--brancoperola);
+   border-radius: 2px;
+   overflow: hidden;
+   height: 40px;
+   
+}
+
+#parallax {
+    height: 250px;
+    background: linear-gradient(rgba(0, 0, 0, 0.26)), url(./img/Parallax.jpg);
+    background-attachment: fixed;
+    background-size: 200%;
+    margin-bottom: 120px;
+}
+
+.btn-entrar {
+    background-color: #e8dfd8;
+    color: black;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 40px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+#Perfumes {
+    text-align: center;
+    font-size: 40px;
+    font-family: britannic;
+    color: #ffff;
+    text-decoration: underline;
+
+}
+
+.impressaoNatural,
+.raizDeOuro,
+.auroraNatura {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 400px;
+    margin-bottom: 80px;
+    margin-top: 55px;
+}
+
+
+.impressaoNatural img,
+.raizDeOuro img,
+.auroraNatura img {
+    width: 550px;
+    border-radius: 10px;
+}
+
+.texto h2 {
+    margin-bottom: 50px;
+    font-family: britannic;
+    font-size: 48px;
+}
+
+.texto p {
+    font-family: Recursive;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+
+.texto {
+    max-width: 300px;
+    text-align: center;
+    color: white;
+}
+
+
+.raizDeOuro {
+    flex-direction: row-reverse;
+}
+
+.btn {
+    font-size: 30px;
+    display: inline-block;
+    padding: 4px 15px;
+    background-color: #e8dfd8;
+    color: black;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.07);
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+}
+
+/* -------------------- Assine já --------------- */
+
+.assineJa {
+    background-color: #3d6d9c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    gap: 90px;
+}
+
+
+.texto-esquerda h2 {
+    color: white;
+    font-size: 48px;
+    text-align: center;
+    font-weight: bold;
+    line-height: 32px;
+}
+
+
+.formulario {
+    text-align: center
+}
+
+.formulario h3 {
+    color: white;
+    font-family: britannic;
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-align: center;
+    margin-left: -400px;
+    gap: 30px;
+}
+
+
+.linha-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.campo label {
+    color: white;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 30px;
+    margin-top: 48px;
+}
+
+.campo input {
+    width: 500px;
+    font-size: 25px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #e0e6ec;
+}
+
+
+.btn-assinar {
+    margin-top: 48px;
+    font-size: 20px;
+    background-color: #e8dfd8;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-assinar:hover {
+    transform: scale(1.05);
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+}
+
+/* -------------------- Roda pé --------------- */
+.footer {
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #3d6d9c;
+}
+
+.titulo {
+    font-family: britannic;
+    font-size: 48px;
+    margin-bottom: 30px;
+    text-decoration: underline;
+}
+
+.conteudo {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #3d6d9c;
+    display: flex;
+    padding: 40px 0;
+    gap: 90px;
+}
+
+.redes,
+.contato {
+    max-width: 300px;
+}
+
+.item {
+    font-family: britannic;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    margin-top: 30px;
+}
+
+.icone {
+    width: 20px;
+    height: 20px;
+}
+
+.redes {
+    font-family: britannic;
+    font-size: 30px;
+    margin-top: -40px;
+}
+
+.contato {
+    font-family: britannic;
+    font-size: 30px;
+    margin-top: -40px;
+}
+
+.btn {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: white;
+    margin-top: 40px;
+}
+
+/* -------------------- Responsividade --------------- */
+
+@media screen and (max-width: 768px) {
+    #sombra {
+        background-color: #9D562390;
+        backdrop-filter: blur(10px);
+        z-index: 1;
+        position: fixed;
+        width: 100vw;
+        height: 100vh;
+        right: -101vw;
+        transition: .5s;
+    }
+
+    #menu_botao {
+        display: block;
+        z-index: 1;
+    }
+
+    nav.menu {
+        /* height: 100vh; */
+        width: 200px;
+        padding: 0px 30px;
+
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 15px;
+
+        position: fixed;
+        top: 165px;
+        right: -210px;
+        z-index: 1;
+        transition: .5s;
+    }
+}
